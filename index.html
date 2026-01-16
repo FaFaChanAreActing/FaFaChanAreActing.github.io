@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaFaChanAreActing - 个人网站</title>
+    <!-- 简单的样式，保证美观且适配手机 -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* 头部导航 */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin-bottom: 10px;
+        }
+        header nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        header nav a:hover {
+            color: #3498db;
+        }
+        /* 主体内容 */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        /* 个人介绍模块 */
+        .about {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .about img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+        .about h2 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        /* 作品展示模块 */
+        .projects {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .projects h2 {
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        .project-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .project-item h3 {
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部：导航栏 -->
+    <header>
+        <h1>你的名字</h1>
+        <nav>
+            <a href="#about">关于我</a>
+            <a href="#projects">我的作品</a>
+            <a href="#contact">联系方式</a>
+        </nav>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="container">
+        <!-- 关于我模块 -->
+        <section class="about" id="about">
+            <center><img src="https://imgchr.com/i/pZsG726" alt="个人头像"></center>
+            <h2>关于我</h2>
+            <p>你好！我是fafa队，一名前端爱好者。</p>
+            <p>我的兴趣爱好：动漫、游戏。</p>
+            <p>个人简介：这个人很懒什么都没有留下。</p>
+        </section>
+
+        <!-- 作品展示模块 -->
+        <section class="projects" id="projects">
+            <h2>我的作品</h2>
+            <div class="project-item">
+                <h3>作品1名称</h3>
+                <p>作品描述：简单说明这个作品的功能、技术栈、完成时间等。</p>
+                <p>作品链接：<a href="作品链接（可选）" target="_blank">点击查看</a></p>
+            </div>
+            <div class="project-item">
+                <h3>作品2名称</h3>
+                <p>作品描述：简单说明这个作品的功能、技术栈、完成时间等。</p>
+                <p>作品链接：<a href="作品链接（可选）" target="_blank">点击查看</a></p>
+            </div>
+        </section>
+    </div>
+
+    <!-- 页脚：联系方式 -->
+    <footer id="contact">
+        <p>联系方式：邮箱 xxx@xxx.com | 微信 xxx | GitHub xxx</p>
+        <p>© 2026 你的名字 - 个人网站</p>
+    </footer>
+</body>
+</html>
